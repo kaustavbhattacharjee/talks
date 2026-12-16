@@ -8,5 +8,6 @@ This repository serves as a central archive of conference presentations, keynote
 
 | Year | Conference | Title |
 |------|-----------|-------|
-| 2026 | [NAEP 2026](./NAEP%202026/) | Accelerating Environmental Permitting Through AI-driven Data Enrichment: The NEPATECv2.0 Framework |
+| 2026 | [AGU 2026](./AGU_2026/) | From Documents to Scientific Data: Building an Integrated, AI-Enabled System for Environmental Reviews |
+| 2026 | [NAEP 2026](./NAEP_2026/) | Accelerating Environmental Permitting Through AI-driven Data Enrichment: The NEPATECv2.0 Framework |
 
